@@ -501,17 +501,27 @@ const photos = ['/unnamed.webp', '/unnamed (1).webp', '/unnamed (2).webp', '/unn
                         </Button>
                       </Stack>
                     </form>
-                  )}
-                               </Card>
+                    )}
+                  </Card>
 
                 <Stack gap="md">
-                <Text fw={700} size="xl" c="#5c4033">
-                  Proudly Serving All of Colorado!
-                </Text>
-<Divider my="lg" size="sm" color="#d6d3d1" />
+                 <Stack gap="xs" align="flex-start">
+                 <Image
+                   src="/Colorado.jpg"
+                    alt="Colorado icon"
+                    w={240}
+                    h="auto"
+                     radius="md"
+                     fit="contain"
+                     />
+                     <Text fw={700} size="xl" c="#5c4033">
+                     Proudly Serving All of Colorado!
+                    </Text>
+                    </Stack>
+                    <Divider my="xs" size="sm" color="#d6d3d1" />
 
-                  <Box>
-                    <Title order={4} mb="xs">Direct Contact:</Title>
+
+                     <Box>
                     <Text>
                       <Text span fw={700}>Email:</Text> mulalic43@comcast.net
                     </Text>
